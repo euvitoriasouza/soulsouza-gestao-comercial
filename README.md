@@ -21,6 +21,18 @@ O banco de dados relacional é composto por quatro tabelas:
 - **Indicador:** cadastro dos indicadores comerciais.
 - **Meta:** definição das metas por vendedor e indicador.
 - **Resultado:** registro dos resultados acumulados.
+- 
+## 📐 Diagrama Entidade-Relacionamento (DER)
+
+O diagrama apresenta a estrutura do banco de dados, suas entidades, atributos e relacionamentos.
+
+![Diagrama Entidade-Relacionamento](modelo-er.png)
+
+### Relacionamentos
+
+- Vendedor → Meta (1:N)
+- Indicador → Meta (1:N)
+- Meta → Resultado (1:N)
 
 ## 🛠️ Tecnologias utilizadas
 
